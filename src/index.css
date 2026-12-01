@@ -1,3 +1,56 @@
-h1 {
-    color: red;
+.blink {
+    animation: blink 1s step-start infinite;
+}
+
+@keyframes blink {
+    50% {visibility: hidden;}
+}
+
+#clock-box {
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    padding: 10px 30px;
+    font-size: 32px;
+    font-family: sans-serif;
+}
+
+#seconds {
+    font-size: 18px;
+}
+
+#watch {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background-color: #6222A3;
+    border: 2px solid #2B0A4F;
+    margin: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+#watch button {
+    position: absolute;
+    background-color: #FFD84D;
+    border: 1px solid #8A6D00;
+    border-radius: 4px;
+    padding: 4px 8px;
+    cursor: pointer;
+}
+
+#mode {
+    top: 30px;
+    right: -40px;
+}
+
+#increase {
+    bottom: 30px;
+    right: -55px;
+}
+
+#lights {
+    bottom: 30px;
+    left: -40px;
 }
